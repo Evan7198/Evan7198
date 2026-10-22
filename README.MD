@@ -12,17 +12,3 @@
 
 ### **Development Tools**
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### **Contact Me**
-
-
-  MAIL:evasch1997@gmail.com  
-
-
----
-
-<div align="center">
-  
-  ![Visitor Count](https://komarev.com/ghpvc/?username=Evan7198&color=blue&style=flat)
-  
-</div>
